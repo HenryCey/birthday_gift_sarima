@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🎉 Birthday Surprise</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #fff1f7, #fce3f0);
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            color: #a00060;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        video {
+            width: 90%;
+            max-width: 800px;
+            border: 5px solid #ffa6c9;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(255, 128, 170, 0.4);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        a.button {
+            margin-top: 40px;
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #cc0066;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+
+        a.button:hover {
+            background-color: #b3005c;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <h1>💖 Watch This Special Message!</h1>
+
+    <video controls>
+        <source src="{{ url_for('static', filename='videos/happy_birthday.mp4') }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    
+    <a href="{{ url_for('gallery') }}" class="button">Next Page</a>
+</body>
+</html>

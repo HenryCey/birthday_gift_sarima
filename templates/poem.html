@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A Poem for Sarima ✨</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to right, #fffafc, #ffe6f0);
+            color: #4b004b;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #cc0066;
+            margin-bottom: 20px;
+        }
+
+        .line {
+            font-size: 1.3rem;
+            margin: 10px auto;
+            max-width: 700px;
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 2px solid #cc0066;
+            animation: typing 2s steps(40, end) forwards, blink 0.75s step-end infinite;
+        }
+
+        .poem-line {
+            visibility: hidden;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes blink {
+            50% { border-color: transparent }
+        }
+
+        a.button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 24px;
+            background-color: #cc0066;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+
+        a.button:hover {
+            background-color: #b3005c;
+        }
+    </style>
+</head>
+<body>
+    <h1>A Poem for You 💕</h1>
+
+    <div id="poem-container">
+        <div class="poem-line" data-text="From test tubes to brushes, you're gracefully rare,"></div>
+        <div class="poem-line" data-text="A balance of wisdom and style that you wear."></div>
+        <div class="poem-line" data-text="You study the science with passion so bright,"></div>
+        <div class="poem-line" data-text="And paint every face with pure joy and light."></div>
+        <br>
+        <div class="poem-line" data-text="In every small sample, you search and you see,"></div>
+        <div class="poem-line" data-text="A world full of answers and sweet mystery."></div>
+        <div class="poem-line" data-text="In every soft stroke of blush and of hue,"></div>
+        <div class="poem-line" data-text="You help others smile — that’s the magic in you."></div>
+        <br>
+        <div class="poem-line" data-text="So here's to your journey, your sparkle, your soul,"></div>
+        <div class="poem-line" data-text="A woman with purpose, a heart full and whole."></div>
+        <div class="poem-line" data-text="This poem’s a whisper, a gift wrapped in rhyme,"></div>
+        <div class="poem-line" data-text="To say — you are loved, in this moment, in time."></div>
+    </div>
+    
+    
+    <a href="/poem" class="button" style="margin-top: 50px;">Back</a>
+    <a href="/gallery" class="button">Next Page/a>
+
+
+     <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="static/audio/Festizie_ft_Neeja_-_The_One_Gospelloop.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        const lines = document.querySelectorAll('.poem-line');
+
+        let delay = 0;
+        lines.forEach((line, index) => {
+            const text = line.getAttribute('data-text');
+            setTimeout(() => {
+                line.classList.add('line');
+                let i = 0;
+                const interval = setInterval(() => {
+                    line.textContent += text[i];
+                    i++;
+                    if (i === text.length) {
+                        clearInterval(interval);
+                    }
+                }, 50);
+                line.style.visibility = 'visible';
+            }, delay);
+            delay += text.length * 50 + 800; // Adjust timing per line
+        });
+    </script>
+</body>
+</html>

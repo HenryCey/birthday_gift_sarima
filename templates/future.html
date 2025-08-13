@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌸 A Letter to Your Future Self</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #fffafc, #ffe0f0);
+      font-family: 'Georgia', serif;
+      color: #7b1e57;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .mirror-frame {
+      position: relative;
+      width: 90%;
+      max-width: 900px;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.4);
+      backdrop-filter: blur(10px);
+      border: 2px solid #ffb6c1;
+      animation: mirrorPulse 8s infinite ease-in-out;
+    }
+
+    .letter {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: justify;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .icons {
+      margin-top: 30px;
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeIn 2.5s ease-in-out;
+    }
+
+    .icons img {
+      width: 60px;
+      height: 60px;
+      transition: transform 0.3s ease;
+    }
+
+    .icons img:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    a.button {
+      margin-top: 40px;
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #cc0066;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    a.button:hover {
+      background-color: #a80054;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes mirrorPulse {
+      0%, 100% {
+        box-shadow: 0 0 25px rgba(255, 182, 193, 0.6);
+      }
+      50% {
+        box-shadow: 0 0 45px rgba(255, 105, 180, 0.8);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🪞 Dear Future Me...</h1>
+
+  <div class="mirror-frame">
+    <div class="letter">
+      <p>
+     You’ve come so far — from the quiet dreams you held close, to the bold steps you’re now taking. Whether you're wearing your lab coat or holding a makeup brush, never forget how powerful, talented, and beautiful you truly are.
+     As you look toward the future, remember the strength and kindness that live within you. You’re a bright light, blending the science of healing with the art of beauty.
+
+      </p>
+      <p>
+        Your journey is just beginning. Life may test you, but your passion, faith, and smile will keep you shining.
+        You are not just meant to exist — you are meant to inspire, to create, and to heal.
+      </p>
+      <p>
+      Your journey is just beginning. Life may test you, but your passion, faith, and smile will keep you shining. You are not just meant to exist — you are meant to inspire, to create, and to heal.
+      Every challenge you face is a step closer to the amazing woman you’re becoming. Trust your journey and embrace every moment with courage and grace. 💖
+      </p>
+      <p>
+        Keep dreaming big, keep pushing forward, and never forget to celebrate yourself along the way. Your passion and dedication are your greatest gifts.
+        The future is yours to create—filled with endless possibilities, love, and success.
+      </p>
+      <p>Shine on, now and always.</p>
+      <p>
+        With love and belief in you,,<br>
+        <strong>— — Your future self. 💌</strong>
+      </p>
+    </div>
+  </div>
+
+  <div class="icons">
+    <img src="{{ url_for('static', filename='images/icons/lab-coat.png') }}" alt="Lab Coat">
+    <img src="{{ url_for('static', filename='images/icons/microscope.png') }}" alt="Microscope">
+    <img src="{{ url_for('static', filename='images/icons/makeup-brush.png') }}" alt="Makeup Brush">
+    <img src="{{ url_for('static', filename='images/icons/heart.png') }}" alt="Heart">
+    <img src="{{ url_for('static', filename='images/icons/glow.png') }}" alt="Glow">
+  </div>
+
+
+  <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="static/audio/Festizie_ft_Neeja_-_The_One_Gospelloop.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+  <a href="/final" class="button">Next Page</a>
+
+</body>
+</html>

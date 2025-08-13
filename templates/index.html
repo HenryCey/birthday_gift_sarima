@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <style>
+        /* Subtle animated gradient background */
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(-45deg, #ffdde1, #ee9ca7, #fad0c4, #fbc2eb);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #333;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Container */
+        .container {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.15);
+            text-align: center;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        input {
+            padding: 10px;
+            width: 200px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 15px;
+            background: #ee9ca7;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background: #d97b8e;
+        }
+
+        .error {
+            color: red;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome 🎉</h1>
+        <p>Please enter your date of birth to continue</p>
+        <input type="password" id="dob" placeholder="DDMMYYYY">
+        <br>
+        <button onclick="checkPassword()">Enter</button>
+        <p id="error" class="error">Incorrect password. Try again.</p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById("dob").value;
+            const correctPassword = "14082025";
+            const errorMsg = document.getElementById("error");
+
+            if (password === correctPassword) {
+                window.location.href = "/home";
+            } else {
+                errorMsg.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

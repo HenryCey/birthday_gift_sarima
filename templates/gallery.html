@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Memories Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fff0f5, #ffeaf2);
+      color: #a00060;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      text-align: center;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .gallery-item {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      border-radius: 20px;
+      overflow: hidden;
+      opacity: 0;
+      animation: flyIn 1s ease-out forwards;
+    }
+
+    .gallery-item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: 20px;
+      z-index: 1;
+      padding: 3px;
+      background: linear-gradient(45deg, #ff1493, #ff66cc, #ff1493, #ff66cc);
+      background-size: 300% 300%;
+      animation: neonBorder 3s linear infinite;
+    }
+
+    .gallery-item img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 16px;
+      transition: transform 0.4s ease-in-out;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    a.button {
+      margin-top: 40px;
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #cc0066;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 1rem;
+    }
+
+    a.button:hover {
+      background-color: #b3005c;
+    }
+
+    @keyframes flyIn {
+      0% {
+        transform: translateY(40px);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes neonBorder {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>💫 Beautiful Memories Together</h1>
+
+  <div class="gallery">
+    <div class="gallery-item" style="animation-delay: 0.2s;">
+      <img src="{{ url_for('static', filename='images/sarima/sarima1.jpg') }}" alt="Memory 1">
+    </div>
+    <div class="gallery-item" style="animation-delay: 0.4s;">
+      <img src="{{ url_for('static', filename='images/sarima/sarima2.jpg') }}" alt="Memory 2">
+    </div>
+    <div class="gallery-item" style="animation-delay: 0.6s;">
+      <img src="{{ url_for('static', filename='images/sarima/sarima3.jpg') }}" alt="Memory 3">
+    </div>
+    <div class="gallery-item" style="animation-delay: 0.8s;">
+      <img src="{{ url_for('static', filename='images/sarima/sarima4.jpg') }}" alt="Memory 4">
+    </div>
+    <div class="gallery-item" style="animation-delay: 1s;">
+      <img src="{{ url_for('static', filename='images/sarima/sarima5.jpg') }}" alt="Memory 5">
+    </div>
+    <div class="gallery-item" style="animation-delay: 1.2s;">
+      <img src="{{ url_for('static', filename='images/sarima/sarima6.jpg') }}" alt="Memory 6">
+    </div>
+  </div>
+
+
+  <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="static/audio/3happy-birthday-334876.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+  
+
+  <a href="/video" class="button">Back</a>
+  <a href="/memory" class="button">Next Page</a>
+</body>
+</html>

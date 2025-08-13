@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sarima 🎉</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f5e6ff, #e0c3fc);
+            font-family: 'Poppins', sans-serif;
+            color: #4b2e83;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-top: 100px;
+            animation: fadeInDown 1.5s ease-in-out;
+        }
+
+        p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 20px auto;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            margin-top: 30px;
+            background-color: purple;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .button:hover {
+            background-color: #6a0dad;
+            transform: translateY(-2px);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Confetti animation */
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: red;
+            animation: fall 5s linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10px) rotate(0deg); }
+            100% { transform: translateY(110vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎉 Happy Birthday, Sarima! 🎉</h1>
+    <p>
+        May your year be filled with love, joy, success, and endless smiles.  
+        You are cherished and celebrated today and always. 💜
+    </p>
+
+    <a href="/home" class="button">Replay from Start</a>
+
+    <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="{{ url_for('static', filename='audio/Festizie_ft_Neeja_-_The_One_Gospelloop.mp3') }}" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Confetti Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const colors = ['#ff69b4', '#ffcc00', '#66ff66', '#66ccff', '#ff6666', '#cc99ff'];
+            for (let i = 0; i < 100; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                confetti.style.opacity = Math.random();
+                confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+                document.body.appendChild(confetti);
+            }
+
+            const audio = document.querySelector('audio');
+            if (audio) audio.volume = 0.2; // soft volume
+        });
+    </script>
+
+</body>
+</html>

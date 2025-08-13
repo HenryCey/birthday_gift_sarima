@@ -1,0 +1,250 @@
+HOME PAGE
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome, Sarima 🎉</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ffe6f0, #f9f3f9);
+            text-align: center;
+            padding: 80px 20px;
+            color: #444;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #cc0066;
+        }
+        p {
+            font-size: 1.2rem;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 24px;
+            background-color: #cc0066;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+        a.button:hover {
+            background-color: #b3005c;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hi Sarima 💖</h1>
+    <p>This is a special little surprise for your birthday.</p>
+    <a href="/medical" class="button">Let’s Begin</a>
+</body>
+</html>
+
+
+
+
+
+MAKEUP.HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Makeup Magic 💄</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #fff0f6, #ffe6f0);
+            color: #2d2d2d;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #b30059;
+        }
+        p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: auto;
+        }
+        .makeup-icon {
+            font-size: 5rem;
+            margin-bottom: 20px;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 24px;
+            background-color: #b30059;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+        a.button:hover {
+            background-color: #99004d;
+        }
+    </style>
+</head>
+<body>
+    <div class="makeup-icon">💄✨</div>
+    <h1>To the Artist with a Brush</h1>
+    <p>
+        You don’t just blend colors — you blend confidence, creativity, and beauty into every stroke.<br>
+        Your makeup artistry lights up faces and hearts. Keep glowing and growing. You’re incredible!
+    </p>
+
+    <a href="/poem" class="button">Continue</a>
+</body>
+</html>
+
+
+MEDICAL.HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Lab Science 💉</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #fdfbfb, #ebedee);
+            color: #333;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #5a005a;
+        }
+        p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: auto;
+        }
+        .lab-icon {
+            font-size: 5rem;
+            margin-bottom: 20px;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 24px;
+            background-color: #5a005a;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+        a.button:hover {
+            background-color: #470047;
+        }
+    </style>
+</head>
+<body>
+    <div class="lab-icon">🧪🔬</div>
+    <h1>To the Genius in the Lab</h1>
+    <p>
+        Your passion for Medical Laboratory Science is inspiring.<br>
+        Behind the microscope and inside every sample, you see what others miss.<br>
+        This page celebrates the scientist in you — focused, brilliant, and full of grace. 💫
+    </p>
+
+    <a href="/makeup" class="button">Next Page</a>
+</body>
+</html>
+
+POEM.HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Poem for Sarima ✨</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to right, #fffafc, #ffe6f0);
+            color: #4b004b;
+            text-align: center;
+            padding: 80px 20px;
+            line-height: 1.8;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #cc0066;
+            position: relative;
+            display: inline-block;
+        }
+
+        .brush-stroke {
+            width: 0;
+            height: 10px;
+            background: #cc0066;
+            border-radius: 20px;
+            margin: 0 auto 30px auto;
+            animation: stroke 2s ease-out forwards;
+        }
+
+        @keyframes stroke {
+            0% { width: 0; opacity: 0; }
+            50% { opacity: 1; }
+            100% { width: 180px; opacity: 1; }
+        }
+
+        .poem {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.2rem;
+            white-space: pre-line;
+            background-color: #fff0f5;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(204, 0, 102, 0.2);
+        }
+
+        a.button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 24px;
+            background-color: #cc0066;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1rem;
+        }
+
+        a.button:hover {
+            background-color: #b3005c;
+        }
+    </style>
+</head>
+<body>
+    <h1>A Poem for You 💕</h1>
+    <div class="brush-stroke"></div>
+
+    <div class="poem">
+        From test tubes to brushes, you're gracefully rare,  
+        A balance of wisdom and style that you wear.  
+        You study the science with passion so bright,  
+        And paint every face with pure joy and light.  
+        
+        In every small sample, you search and you see,  
+        A world full of answers and sweet mystery.  
+        In every soft stroke of blush and of hue,  
+        You help others smile — that’s the magic in you.  
+        
+        So here's to your journey, your sparkle, your soul,  
+        A woman with purpose, a heart full and whole.`  
+        This poem’s a whisper, a gift wrapped in rhyme,  
+        To say — you are loved, in this moment, in time.
+    </div>
+
+    <a href="#" class="button">Watch the Surprise</a>
+</body>
+</html>

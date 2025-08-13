@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5e6ff, #e0c3fc);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #4b2e83;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            padding: 40px 20px;
+        }
+
+        .images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .images img {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .images img:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 5px 25px rgba(138, 43, 226, 0.6);
+        }
+
+        .card {
+            max-width: 800px;
+            margin: auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+            border: 2px solid rgba(138, 43, 226, 0.2);
+            font-size: 18px;
+            line-height: 1.6;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .next-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: purple;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .next-btn:hover {
+            background-color: #6a0dad;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="images">
+            <img src="static/images/sarima/pot1.jpg" alt="Portrait 1">
+            <img src="static/images/sarima/pot2.jpg" alt="Portrait 2">
+        </div>
+
+        <div class="card">
+            <h2>💖 Happy Birthday! 💖</h2>
+            <p>
+                Wishing you the very best on your special day. My prayer for you today is this blessing from Numbers 6:24-26:  
+                “The Lord bless you and keep you;
+                 The Lord make His face shine upon you and be gracious to you;
+                 The Lord lift up His countenance upon you and give you peace.”  
+                I pray that you may find your footing in life and discover the right path meant for you—in your career and in every other area of life. Amen.  
+                Happy Birthday once again, Sarima.🎉💐 <br>
+
+               <strong>— Henry Ceylon</strong> 
+            </p>
+        </div>
+
+        <a href="{{ url_for('future') }}" class="next-btn">Next</a>
+    </div>
+
+    <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="static/audio/Moses_Bliss_-_Carry_Am_Go_[Official_Audio](256k).mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        // Set audio volume
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.querySelector('audio');
+            if (audio) {
+                audio.volume = 0.2; // softer volume
+            }
+        });
+    </script>
+
+</body>
+</html>
